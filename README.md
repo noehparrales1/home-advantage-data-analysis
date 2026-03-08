@@ -11,6 +11,25 @@ This analysis combines data wrangling, exploratory analysis, and statistical com
 
 ---
 
+## My Contributions (Noeh Parrales)
+
+I contributed across both the analytical and research components of the project.
+
+### Data & Analysis
+- Explored and analyzed the NFL dataset
+- Compared home vs. away team performance
+- Cleaned and structured raw data for usability
+- Calculated correlations to identify performance trends
+
+### Research & Writing
+- Helped develop the research question and project framework
+- Contributed to drafting and refining the project conclusion
+- Assisted in interpreting analytical findings
+
+This project strengthened my experience in data wrangling, exploratory analysis, and translating quantitative findings into structured insights.
+
+---
+
 ## Research Questions
 
 - Do teams perform better at home compared to away?
@@ -42,25 +61,6 @@ Jupyter Notebook • Data Cleaning • Statistical Analysis
 - Home teams demonstrate measurable performance advantages over away teams.
 - Attendance levels show correlation patterns with team outcomes.
 - However, results suggest additional confounding factors (team strength, schedule, travel) contribute to performance variance.
-
----
-
-## My Contributions (Noeh Parrales)
-
-I contributed across both the analytical and research components of the project.
-
-### Data & Analysis
-- Explored and analyzed the NFL dataset
-- Compared home vs. away team performance
-- Cleaned and structured raw data for usability
-- Calculated correlations to identify performance trends
-
-### Research & Writing
-- Helped develop the research question and project framework
-- Contributed to drafting and refining the project conclusion
-- Assisted in interpreting analytical findings
-
-This project strengthened my experience in data wrangling, exploratory analysis, and translating quantitative findings into structured insights.
 
 ---
 
